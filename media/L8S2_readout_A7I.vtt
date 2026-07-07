@@ -1,0 +1,14 @@
+WEBVTT
+
+NOTE kind=ledger readout
+NOTE run_ref=L8S2-AKEK
+
+00:00:00.000 --> 00:00:21.000
+series calibration
+
+00:00:21.000 --> 00:00:22.000
+repository=atlaskeep-L8S2-EIQM
+document=records/L8S2_T9Y_survey.md
+
+00:00:22.000 --> 00:00:29.000
+archive readout complete
